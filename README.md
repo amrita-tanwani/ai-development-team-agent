@@ -4,8 +4,8 @@ You describe a Python program, and a team of AI agents plans it, writes it and r
 
 ## Live Links
 
-- **Frontend:** [https://your-frontend-url.com](https://ai-development-team-agent-nine.vercel.app/)
-- **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/](https://ai-development-team-agent-production-e27ab3af.up.railway.app/) (Swagger docs at `/docs`)
+- **Frontend:** [AI Develoment Team)](https://ai-development-team-agent-amrita.netlify.app/)
+- **Backend API:** [https://ai-development-team-agent-production.up.railway.app](https://ai-development-team-agent-production.up.railway.app) (Swagger docs at `/docs`)
 
 - ![Dashborad Screen](images/dashboard.png)
 
