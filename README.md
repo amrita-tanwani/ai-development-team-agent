@@ -2,7 +2,12 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
-![Dashborad Screen](images/dashboard.png)
+## Live Links
+
+- **Frontend:** [https://your-frontend-url.com](https://ai-development-team-agent-nine.vercel.app/)
+- **Backend API:** [https://ai-development-team-agent-production-e27ab3af.up.railway.app/](https://ai-development-team-agent-production-e27ab3af.up.railway.app/) (Swagger docs at `/docs`)
+
+- ![Dashborad Screen](images/dashboard.png)
 
 ## What it is for
 
