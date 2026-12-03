@@ -17,24 +17,37 @@ export const ROLES = [
 
 export function Welcome({ onPrompt, disabled }: { onPrompt: (query: string) => void; disabled: boolean }) {
   return <div className="welcome" data-enter>
-    <p className="eyebrow">AI Development Team</p>
-    <h1>Describe a program.<br /><em>Three agents build it.</em></h1>
-    <p className="lede">A supervisor passes your request to a planner, a developer and a reviewer.
-      The developer gets up to three passes to satisfy the review. Then you can download the code.</p>
+    <section className="welcome-hero">
+      <div className="welcome-hero-inner">
+        <p className="eyebrow">AI development team</p>
+        <h1>From first idea<br /><em>to working code.</em></h1>
+        <p className="lede">A planner scopes the work, a developer writes the code, and a reviewer checks it against the plan. Then download the finished files.</p>
+      </div>
+    </section>
 
-    <ol className="pipeline" aria-label="How a run works">
-      {ROLES.map(({ icon: Icon, name, does }, i) => <li key={name}>
-        <span className="pipeline-step">{i + 1}</span>
-        <Icon size={18} strokeWidth={1.6} aria-hidden />
-        <strong>{name}</strong><span>{does}</span>
-      </li>)}
-    </ol>
+    <div className="welcome-content">
+      <section aria-labelledby="workflow-title">
+        <div className="welcome-content-heading">
+          <div><p className="eyebrow">A clear process</p><h2 id="workflow-title">Three agents. One team.</h2></div>
+          <p className="welcome-support">Each specialist hands off to the next, from your first request through the final review.</p>
+        </div>
+        <ol className="pipeline" aria-label="How a run works">
+          {ROLES.map(({ icon: Icon, name, does }, i) => <li key={name}>
+            <span className="pipeline-step">{i + 1}</span>
+            <Icon size={18} strokeWidth={1.6} aria-hidden />
+            <strong>{name}</strong><span>{does}</span>
+          </li>)}
+        </ol>
+      </section>
 
-    <h2 className="section-label">Try one</h2>
-    <div className="examples">
-      {examples.map(({ title, query }) => <button key={title} className="example" onClick={() => onPrompt(query)} disabled={disabled}>
-        <strong>{title}</strong><span>{query}</span><ArrowUpRight size={15} className="example-arrow" aria-hidden />
-      </button>)}
+      <section className="examples-block" aria-labelledby="examples-title">
+        <h2 id="examples-title" className="section-label">A few ideas to get started</h2>
+        <div className="examples">
+          {examples.map(({ title, query }) => <button key={title} className="example" onClick={() => onPrompt(query)} disabled={disabled}>
+            <strong>{title}</strong><span>{query}</span><ArrowUpRight size={15} className="example-arrow" aria-hidden />
+          </button>)}
+        </div>
+      </section>
     </div>
   </div>;
 }
